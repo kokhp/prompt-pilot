@@ -22,7 +22,7 @@ export function TabsList({ children, className }: { children: ReactNode; classNa
   );
 }
 
-export function TabsTrigger({ value, children, className }: { value: string; children: ReactNode; className?: string }) {
+export function TabsTrigger({ value, children, className, onClick }: { value: string; children: ReactNode; className?: string; onClick?: () => void }) {
   const { active, setActive } = useContext(TabsContext);
   return (
     <button
@@ -33,7 +33,10 @@ export function TabsTrigger({ value, children, className }: { value: string; chi
           : 'text-gray-500 hover:text-gray-700 dark:text-gray-400 dark:hover:text-gray-300',
         className
       )}
-      onClick={() => setActive(value)}
+      onClick={() => {
+        setActive(value);
+        onClick?.();
+      }}
     >
       {children}
     </button>

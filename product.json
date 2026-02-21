@@ -1,0 +1,241 @@
+{
+  "name": "PromptPilot",
+  "slug": "prompt-pilot",
+  "tagline": "One prompt. Every AI model. Best results, always.",
+  "description": "PromptPilot is an intelligent AI model aggregator that routes your prompts to the optimal model for each task. Stop manually switching between ChatGPT, Claude, and Gemini — let our smart router pick the best model while our prompt optimizer ensures you get the highest quality responses every time.",
+  "category": "BETTER_ALTERNATIVE",
+  "pain_point": "Users are frustrated with AI model limitations, aggressive filters, and having to manually switch between multiple AI services to get the best results",
+  "target_audience": "AI power users, content creators, developers, and knowledge workers who use multiple AI models daily and want better results with less friction",
+  "competitors": [
+    "OpenRouter",
+    "Poe",
+    "TypingMind",
+    "ChatHub"
+  ],
+  "competitive_gaps": [
+    "No existing tool offers intelligent auto-routing based on query analysis",
+    "Prompt optimization is manual and left entirely to the user",
+    "No unified cost tracking across multiple AI providers",
+    "Side-by-side comparison tools lack persistence and analytics",
+    "Developer tools have no UI; consumer tools lack customization depth"
+  ],
+  "features": [
+    {
+      "name": "Multi-Model Chat Interface",
+      "description": "Unified chat UI supporting OpenAI, Anthropic, Google, Mistral, and Meta models with seamless switching",
+      "layer": 0,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Users can chat with any supported model from a single interface",
+        "Model switching is instant with no context loss",
+        "Supports streaming responses from all providers"
+      ]
+    },
+    {
+      "name": "Bring Your Own Keys",
+      "description": "Securely store and manage API keys for each AI provider with encrypted storage",
+      "layer": 0,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "API keys are encrypted at rest in the database",
+        "Users can add, update, and remove keys per provider",
+        "Key validation checks connectivity on save"
+      ]
+    },
+    {
+      "name": "Conversation Persistence",
+      "description": "All conversations are saved with full-text search, tagging, and folder organization",
+      "layer": 0,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Conversations persist across sessions in PostgreSQL",
+        "Full-text search across all conversation history",
+        "Users can tag, star, and organize conversations into folders"
+      ]
+    },
+    {
+      "name": "Smart Model Router",
+      "description": "AI-powered query analyzer that automatically selects the optimal model based on task type, complexity, and cost preferences",
+      "layer": 1,
+      "priority": "critical",
+      "acceptance_criteria": [
+        "Router classifies queries into categories (code, creative, analysis, etc.)",
+        "Model selection considers user cost preferences and quality requirements",
+        "Users can override auto-routing and see the routing rationale"
+      ]
+    },
+    {
+      "name": "Prompt Templates Library",
+      "description": "Pre-built and custom prompt templates for common use cases like writing, coding, analysis, and research",
+      "layer": 1,
+      "priority": "high",
+      "acceptance_criteria": [
+        "Ships with 20+ pre-built templates across categories",
+        "Users can create, edit, and save custom templates",
+        "Templates support variable placeholders for reuse"
+      ]
+    },
+    {
+      "name": "Side-by-Side Comparison",
+      "description": "Send the same prompt to multiple models simultaneously and compare responses in a split view",
+      "layer": 2,
+      "priority": "high",
+      "acceptance_criteria": [
+        "Users can select 2-4 models for simultaneous comparison",
+        "Responses stream in parallel in a split-pane layout",
+        "Users can rate and select the best response"
+      ]
+    },
+    {
+      "name": "Prompt Optimizer",
+      "description": "AI-powered suggestions to improve prompt clarity, specificity, and effectiveness before sending",
+      "layer": 2,
+      "priority": "high",
+      "acceptance_criteria": [
+        "Analyzes prompts and suggests improvements in real-time",
+        "Shows before/after prompt comparison",
+        "Tracks improvement in response quality over time"
+      ]
+    },
+    {
+      "name": "Custom Personas",
+      "description": "Create and save custom AI personas with specific system prompts, model preferences, and behavior settings",
+      "layer": 3,
+      "priority": "medium",
+      "acceptance_criteria": [
+        "Users can create personas with custom system prompts",
+        "Each persona can have a preferred model and temperature setting",
+        "Personas are accessible from the chat interface via quick-switch"
+      ]
+    },
+    {
+      "name": "Usage & Cost Dashboard",
+      "description": "Real-time tracking of token usage, costs, and spending across all AI providers in one unified view",
+      "layer": 3,
+      "priority": "medium",
+      "acceptance_criteria": [
+        "Displays daily, weekly, and monthly cost breakdowns by provider",
+        "Shows token usage per model with cost estimates",
+        "Supports budget alerts and configurable spending limits"
+      ]
+    },
+    {
+      "name": "Response Quality Analytics",
+      "description": "Track which models perform best for your specific use cases with automatic quality scoring and trends",
+      "layer": 4,
+      "priority": "medium",
+      "acceptance_criteria": [
+        "Users can rate responses to build personal quality profiles",
+        "System learns model preferences per query category over time",
+        "Dashboard shows model performance trends and recommendations"
+      ]
+    },
+    {
+      "name": "Team Workspaces",
+      "description": "Shared prompt libraries, conversation threads, and model configurations for team collaboration",
+      "layer": 4,
+      "priority": "low",
+      "acceptance_criteria": [
+        "Teams can share prompt templates and personas",
+        "Admin can set team-wide model and spending policies",
+        "Activity feed shows team usage and shared conversations"
+      ]
+    },
+    {
+      "name": "Community Template Marketplace",
+      "description": "Discover, share, and remix prompt templates from the PromptPilot community",
+      "layer": 5,
+      "priority": "low",
+      "acceptance_criteria": [
+        "Users can publish templates with descriptions and tags",
+        "Browse and search community templates by category and rating",
+        "One-click import of community templates into personal library"
+      ]
+    },
+    {
+      "name": "API Access",
+      "description": "Programmatic access to the smart routing engine and prompt optimizer for developers building AI applications",
+      "layer": 5,
+      "priority": "low",
+      "acceptance_criteria": [
+        "RESTful API with authentication and rate limiting",
+        "Endpoints for routing, prompt optimization, and model comparison",
+        "API documentation with code examples in multiple languages"
+      ]
+    },
+    {
+      "name": "Workflow Chains",
+      "description": "Chain multiple prompts together into automated multi-step workflows with conditional logic and branching",
+      "layer": 6,
+      "priority": "low",
+      "acceptance_criteria": [
+        "Visual workflow builder for chaining prompts sequentially",
+        "Output from one step feeds as input to the next",
+        "Support for conditional branching based on response content"
+      ]
+    }
+  ],
+  "keywords": [
+    "AI model aggregator",
+    "multi-model chat",
+    "prompt optimization",
+    "AI router",
+    "ChatGPT alternative",
+    "AI comparison tool",
+    "prompt engineering",
+    "LLM gateway"
+  ],
+  "subreddits": [
+    "ChatGPT",
+    "artificial",
+    "LocalLLaMA",
+    "PromptEngineering",
+    "singularity",
+    "MachineLearning"
+  ],
+  "color_primary": "#7C3AED",
+  "color_secondary": "#5B21B6",
+  "hero": {
+    "headline": "Stop Switching Between AI Models",
+    "subheadline": "PromptPilot intelligently routes your prompts to the best AI model for every task. One interface, every model, optimized results.",
+    "cta_text": "Start Free",
+    "cta_url": "/signup"
+  },
+  "problem": {
+    "headline": "AI is powerful but fragmented",
+    "points": [
+      "You juggle ChatGPT, Claude, and Gemini tabs because no single model is best at everything",
+      "Aggressive content filters reject legitimate prompts for creative writing, research, and coding tasks",
+      "You waste time manually crafting prompts when a smarter tool could optimize them for you",
+      "You have no idea how much you're spending across multiple AI subscriptions and API keys"
+    ]
+  },
+  "solution": {
+    "headline": "One intelligent interface for every AI model",
+    "description": "PromptPilot's smart router analyzes your prompt and automatically selects the best AI model for the task. Our prompt optimizer ensures you get the highest quality response, while unified cost tracking keeps your spending transparent. Bring your own API keys or use our credits — either way, you get better results with less effort."
+  },
+  "faq": [
+    {
+      "question": "Is there a free tier?",
+      "answer": "Yes! The free tier includes 50 routed queries per day with your own API keys. Paid plans add more routing intelligence, prompt optimization, and team features."
+    },
+    {
+      "question": "Which AI models are supported?",
+      "answer": "We support OpenAI (GPT-4o, o1, o3), Anthropic (Claude 4.5/4.6), Google (Gemini 2.0), Mistral, Meta Llama, and more. New models are added within days of launch."
+    },
+    {
+      "question": "Do I need my own API keys?",
+      "answer": "You can bring your own API keys for direct provider pricing, or use PromptPilot credits for a simpler pay-as-you-go experience. BYOK users pay zero markup."
+    },
+    {
+      "question": "Is my data private?",
+      "answer": "When using your own API keys, prompts go directly to the provider — we never store or log your conversation content. Our routing analysis happens locally before the request is sent."
+    },
+    {
+      "question": "How does smart routing work?",
+      "answer": "Our routing engine analyzes your prompt's intent, complexity, and requirements, then matches it to the model with the best track record for that type of task. You can always override the selection or see the routing rationale."
+    }
+  ],
+  "total_score": 128,
+  "monetization_mode": "free"
+}
